@@ -1,0 +1,208 @@
+body {
+    font-family: "Poppins", "Arial", sans-serif;
+    background-color: #F9E0F9;
+    color: #2c2c2c;
+    margin: 0;
+}
+
+h2 {
+    font-family: "Orbitron", "Arial", sans-serif;
+    color: #111111;
+    padding-left: 30px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.logo {
+    display: inline-block;
+    vertical-align: middle;
+    padding-right: 5px;
+    height: 30px;
+    width: 35px;
+}
+
+h1 {
+    font-family: "Orbitron", "Arial", sans-serif;
+    color: #111111;
+    text-align: center;
+    padding-bottom: 0;
+}
+
+.subtitle {
+    padding: 0 30vw;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+p {
+    font-family: "Poppins", "Arial", sans-serif;
+    color: #111111;
+    font-size: 16px;
+    text-align: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 0;
+}
+
+.computer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem auto;
+}
+
+.monitor {
+    width: 700px;
+    height: 450px;
+    background: #000;
+    border: 12px solid #adadad;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.base {
+    width: 250px;
+    height: 40px;
+    background: #adadad;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.screen {
+    background: linear-gradient(180deg, #2c2c2c 0%, #000000 100%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+.folder {
+    width: 100px;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease;
+    text-align: center;
+}
+
+.folder:hover {
+    transform: scale(1.1);
+}
+
+.folder img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.folder p {
+    margin-top: 0.3rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-window {
+    background-color: #ffffff;
+    border: 3px solid #53c0ff;
+    border-radius: 6px;
+    width: 400px;
+    text-align: left;
+    box-shadow: 6px 6px 0 #a5a9b4;
+    margin: 2rem;
+    max-width: calc(100% - 4rem);
+}
+
+.popup-header {
+    background-color: #53c0ff;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1 rem;
+}
+
+.pop-up content {
+    padding: 1rem;
+    color: #2c2c2c;
+}
+
+.timeline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.event {
+    background-color: #b72c8a;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0,0.5);
+    width: 160px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    padding: 1rem;
+}
+
+.event:hover {
+    transform: scale(1.05);
+}
+
+.event img {
+    width: 100%;
+    border-radius: 8px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.event h3 {
+    margin: 0.5rem 0 0;
+}
+
+.details {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.hidden {
+    display: none;
+}
+
+#close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    background: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
